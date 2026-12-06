@@ -1,3 +1,5 @@
 This is a temporary file created to test various Git commands.
 
 This line indicates the second local commit.
+
+This line indicates the final commit.
