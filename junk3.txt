@@ -1,1 +1,5 @@
 I switched to the main branch and this junk file reflects the change recorded in the commit
+
+# 3(h)
+
+This comment is part of my answer to question (h). I will create another commit with the message “Final commit in preparation for part (i) of the homework.”
