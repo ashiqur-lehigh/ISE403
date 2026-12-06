@@ -1,2 +1,2 @@
 # ISE403
-This repository is part of a class project in Lehigh University’s ISE department. Everyone is welcome to access it.
+This repository contains coursework and class projects for ISE 403 in Lehigh University’s Department of Industrial and Systems Engineering. All materials are publicly available for reference and learning.
